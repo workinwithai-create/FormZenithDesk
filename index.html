@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FormZenithDesk — Next-Level Loop Form Expander</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>FormZenithDesk</h1>
+    <p>True next-level 8–64 bar loop-to-form desk. Your chords & BPM first. Live FluidR3 chairs. Grid-perfect WAV + MIDI.</p>
+    <div id="status">Tap to start audio</div>
+    <div id="progress">Loading samples…</div>
+  </header>
+
+  <section class="controls">
+    <label>BPM <input type="number" id="bpm" min="60" max="180" value="100"></label>
+    <label>Key <select id="key"><option>Am</option><option>C</option><option>G</option><option>Dm</option><option>Em</option><option>F</option></select></label>
+    <label>Chords <input type="text" id="chords" value="Am F C G" placeholder="Am F C G"></label>
+    <label>Bars <input type="number" id="bars" min="4" max="64" value="16" step="4"></label>
+    <button id="play">Play</button>
+    <button id="stop">Stop</button>
+    <button id="export-wav">Export WAV (loop)</button>
+    <button id="export-tail">Export with tail</button>
+    <button id="export-midi">Export MIDI</button>
+  </section>
+
+  <section id="chairs">
+    <h3>Chairs (mute to silence)</h3>
+    <label><input type="checkbox" data-chair="drums" checked> Drums</label>
+    <label><input type="checkbox" data-chair="bass" checked> Bass</label>
+    <label><input type="checkbox" data-chair="piano" checked> Piano</label>
+    <label><input type="checkbox" data-chair="guitar" checked> Guitar</label>
+    <label><input type="checkbox" data-chair="violin"> Violin</label>
+    <label><input type="checkbox" data-chair="trumpet"> Trumpet</label>
+  </section>
+
+  <div id="playhead-container"><div id="playhead"></div></div>
+  <pre id="punch">Form punch list will appear here</pre>
+
+  <p class="note">iOS: silent switch mutes Web Audio. Hardware MIDI keyboard supported for live input (on-screen fallback).</p>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
